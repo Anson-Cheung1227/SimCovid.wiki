@@ -59,5 +59,47 @@ public class AirportSO : ScriptableObject
 ScriptableObject represents an airport
 
 Location: AirportSO.cs
+
+### AllStatesManager
+```cs
+public class AllStatesManager : MonoBehaviour
+```
+Handles all the states
+
+Location: AllStatesManager.cs
+
+### CameraController
+```cs
+public class CameraController : MonoBehaviour 
+```
+Handles Camera movement
+
+Location: CameraController.cs
+
+### CoreGameSO
+```cs
+[CreateAssetMenu(fileName = "New Core Game", menuName = "Scriptable Objects/CoreGameSO")]
+public class CoreGameSO : ScriptableObject 
+```
+ScriptableObject for the resources needed for a scenario
+
+Location: CoreGameSO.cs
+
+### DataManager
+```cs
+public class DataManager : MonoBehaviour 
+```
+Manages data for a scenario
+
+Location: DataManager.cs
+
+### [Work in Progress] DeathGeneration
+```cs
+public class DeathGeneration : MonoBehaviour
+```
+Generate death cases
+
+Location: DeathGeneration.cs
+
 # SimCovidAPI
 # UI
