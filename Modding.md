@@ -106,7 +106,7 @@ public class ExampleMod : IMod
 
 *Note: any classes that implements IMod **MUST** have a parameterless constructor
 ```cs
-public CoreMod() { }
+public ExampleMod() { }
 ```
 Then, build your project.
 
