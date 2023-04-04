@@ -108,3 +108,24 @@ public class ExampleMod : IMod
 ```cs
 public CoreMod() { }
 ```
+Then, build your project.
+
+Place your .dll file inside (Build Directory)\SimCovid_Data\Mods\(YourModName)\
+
+## Creating settings.json
+
+SimCovid application will read **settings.json** to obtain information about your mod. The "main" value **MUST** be set to the name of the class that implements IMod.
+
+Navigate to (Build Directory)\SimCovid_Data\Mods\(YourModName)\
+
+Create a file called "**settings.json**"
+
+Edit the file and provide the name of the class that implements IMod using the "**main**" value
+```json
+{
+    "main" : "ExampleMod"
+}
+```
+Lastly, save the file.
+
+Congratulations! You've created your first mod in SimCovid!
