@@ -101,5 +101,13 @@ Generate death cases
 
 Location: DeathGeneration.cs
 
+### DataManager
+```cs
+public class DataManager : MonoBehaviour 
+```
+Manages data for the game
+
+Location: DataManager.cs
+
 # SimCovidAPI
 # UI
