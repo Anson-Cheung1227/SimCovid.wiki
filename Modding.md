@@ -8,7 +8,7 @@ Currently, SimCovid only supports modding via C# using SimCovidAPI. We have no p
 
 SimCovidAPI.dll is **NOT** released yet as of this writing, however, developers can build the dll files themselves in Unity.
 
-SimCovid application reads the mods from (Build Directory)\SimCovid_Data\Mods\, please see [Folder Structure](https://github.com/Anson-Cheung1227/SimCovid/wiki/Modding#folderstructure) on how to set it up
+SimCovid application reads the mods from (Build Directory)\SimCovid_Data\Mods\, please see [Folder Structure](https://github.com/Anson-Cheung1227/SimCovid/wiki/Modding#folder-structure) on how to set it up
 
 ## Folder structure
 
