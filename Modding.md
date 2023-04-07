@@ -51,7 +51,9 @@ Go to **(Build Directory)\SimCovid_Data\Managed\** and find **SimCovidAPI.dll**
 
 <ins>3: Creating a mods folder</ins>
 
-Navigate to **(Build Directory)\SimCovid_Data\Managed\**
+Navigate to **(Build Directory)\SimCovid_Data\Mods\**
+
+Create a sub folder of your mod name
 
 ## Creating a project
 
